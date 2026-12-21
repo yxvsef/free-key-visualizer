@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "free-key-visualizer"
+version = "1.0.0"
+description = "Free key visualizer overlay in Python for streamers and gamers — WASD, mouse, themes and custom colors"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+keywords = ["key-visualizer", "key-overlay", "streaming", "obs", "wasd", "python", "gaming"]
+
+[project.scripts]
+free-key-visualizer = "free_key_visualizer.app:main"
+
+[tool.setuptools]
+packages = ["free_key_visualizer"]
