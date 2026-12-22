@@ -11,6 +11,16 @@ clean **keystroke overlay** that uses almost no RAM next to the game.
 > KeyForge v2.3.0 — formerly *Free Key Visualizer*. Same app, new name:
 > your settings, profiles and licence carry over automatically.
 
+## Download (Windows, no Python needed)
+
+**[⬇ Download KeyForge.exe](https://github.com/yxvsef/free-key-visualizer/releases/latest)**
+— one file, double-click and it runs. No Python, no installer, global
+key/mouse capture included. Windows may show a SmartScreen warning the
+first time (the .exe is not code-signed yet): click **More info → Run
+anyway**.
+
+Prefer the source? See [Run it](#run-it) below.
+
 ## Features
 
 - **Animated key pills** — Pop, Slide, Fade or Bounce entry, smooth fade-out,
