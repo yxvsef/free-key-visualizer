@@ -132,3 +132,13 @@ input overlay for Twitch, YouTube, TikTok LIVE and OBS streamers and
 gamers, with animated keycaps, mouse visualization, APM meter,
 per-game profiles and an OBS Browser Source. By
 [yxvsef](https://github.com/yxvsef) · [yxvssef.com](https://yxvssef.com).*
+
+## Code signing policy
+
+Free code signing provided by [SignPath.io](https://signpath.io), certificate by [SignPath Foundation](https://signpath.org).
+
+- **Authors / committers:** [yxvsef](https://github.com/yxvsef) (maintainer)
+- **Reviewers:** [yxvsef](https://github.com/yxvsef) (maintainer)
+- **Approvers:** [yxvsef](https://github.com/yxvsef) (maintainer)
+
+**Privacy policy:** This program will not transfer any information to other networked systems unless specifically requested by the user or the person installing or operating it. Keystrokes are processed locally; the app only makes network calls for the Pro licence check and when the user clicks **Check for updates**, as described in the Privacy section above.
