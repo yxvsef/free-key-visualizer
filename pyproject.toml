@@ -3,16 +3,21 @@ requires = ["setuptools>=61"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "free-key-visualizer"
-version = "1.0.0"
-description = "Free key visualizer overlay in Python for streamers and gamers — WASD, mouse, themes and custom colors"
+name = "keyforge"
+version = "2.3.0"
+description = "KeyForge — free keystroke and mouse visualizer overlay for streamers and gamers: WASD input overlay, animated keycaps, APM meter, OBS Browser Source"
 readme = "README.md"
 requires-python = ">=3.10"
 license = { text = "MIT" }
-keywords = ["key-visualizer", "key-overlay", "streaming", "obs", "wasd", "python", "gaming"]
+authors = [{ name = "yxvsef" }]
+keywords = ["keyforge", "key-visualizer", "keystroke-overlay", "input-overlay", "wasd-overlay", "streaming", "obs", "twitch", "gaming", "python"]
+
+[project.urls]
+Homepage = "https://yxvssef.com"
+Checkout = "https://buy.polar.sh/polar_cl_ggEeELrajDnb9587FBjAtKMaNoPMG0UVMlKxo4ZGw9s"
 
 [project.scripts]
-free-key-visualizer = "free_key_visualizer.app:main"
+keyforge = "keyforge.app:main"
 
 [tool.setuptools]
-packages = ["free_key_visualizer"]
+packages = ["keyforge"]
